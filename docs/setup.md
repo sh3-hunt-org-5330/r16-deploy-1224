@@ -1,1 +1,1 @@
-Setup guide, step by step.
+Setup guide.
